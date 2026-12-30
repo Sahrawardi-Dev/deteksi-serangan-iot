@@ -1,0 +1,72 @@
+{
+  "model": "Random Forest",
+  "fitur_angka": [
+    "fwd_URG_flag_count",
+    "flow_pkts_payload.avg",
+    "fwd_PSH_flag_count",
+    "fwd_last_window_size",
+    "flow_iat.min",
+    "fwd_pkts_payload.avg",
+    "fwd_pkts_payload.max",
+    "flow_FIN_flag_count",
+    "payload_bytes_per_second",
+    "fwd_header_size_min"
+  ],
+  "kategori": {
+    "proto": [
+      "icmp",
+      "tcp",
+      "udp"
+    ],
+    "service": [
+      "-",
+      "dhcp",
+      "dns",
+      "http",
+      "irc",
+      "mqtt",
+      "ntp",
+      "radius",
+      "ssh",
+      "ssl"
+    ]
+  },
+  "kelas_normal": [
+    "MQTT_Publish",
+    "Thing_Speak",
+    "Wipro_bulb"
+  ],
+  "kelas_dibuang": [
+    "NMAP_FIN_SCAN"
+  ],
+  "jumlah_latih": 14605,
+  "jumlah_uji": 3652,
+  "skor_uji": {
+    "F1 macro": 0.9230487324267952,
+    "Balanced accuracy": 0.9125398700926602,
+    "Accuracy": 0.9830230010952903
+  },
+  "perbandingan": [
+    {
+      "Model": "Random Forest",
+      "F1 macro": 0.9477922049116009,
+      "Balanced accuracy": 0.9413944223896443,
+      "Accuracy": 0.9850736049298184,
+      "Simpangan F1": 0.014086466371765116
+    },
+    {
+      "Model": "Gradient Boosting",
+      "F1 macro": 0.932999423878794,
+      "Balanced accuracy": 0.9367876583768873,
+      "Accuracy": 0.9824032865457035,
+      "Simpangan F1": 0.013561889122068457
+    },
+    {
+      "Model": "Logistic Regression",
+      "F1 macro": 0.7967225188679161,
+      "Balanced accuracy": 0.9263410050836697,
+      "Accuracy": 0.9315302978432044,
+      "Simpangan F1": 0.013332344707303878
+    }
+  ]
+}
